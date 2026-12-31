@@ -1,0 +1,33 @@
+HTTP/2 302 
+date: Sun, 20 Dec 2026 21:24:18 GMT
+content-type: text/html; charset=UTF-8
+location: login.php
+x-powered-by: PHP/8.1.34
+set-cookie: PHPSESSID=37g6a1clqc1ss6n8viiiogto7d; path=/; secure; HttpOnly; SameSite=Lax
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-cache, no-store, must-revalidate, max-age=0
+pragma: no-cache
+server: cloudflare
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=bCluczOOh%2Bz1OOJ9mspmZOhP996BOe%2FwAV9KxlvU4TAXrnZ4o4UWM2dr6TpNd%2FqouxvSlGYYl5eWuIaEMMscM6ye2DKyIBEsIeLhn%2BQO2g8HNM7uTm45jMFtv5wgOX4rFLhXGg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6d1b6915c48e715-SIN
+
+HTTP/2 200 
+date: Sun, 20 Dec 2026 21:24:19 GMT
+content-type: text/html; charset=UTF-8
+x-powered-by: PHP/8.1.34
+set-cookie: PHPSESSID=p8b6hbrco4h2111labbe7bocdh; path=/; secure; HttpOnly; SameSite=Lax
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+server: cloudflare
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yA%2FRg1o1GMxI5hE23s2axXCXA%2FT82GYjTfHzV5bxdNDK0K9sRv8BcYq5Me1UA2GZsN4ko7jrsNRhTJalTWvbWnT4%2FdSthRYf%2F6QgMolrZaQe2ZzCgIb2r5dUTWFr2w6xJU3Buw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6d1b692af23e715-SIN
+alt-svc: h3=":443"; ma=86400
+

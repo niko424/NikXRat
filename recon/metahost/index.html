@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MetaHosting - Masuk &amp; Daftar</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"><link href="assets/theme.css?v=7" rel="stylesheet"></head>
+<body>
+  <div class="auth-top">
+    <div class="brand"><div class="logo"><i class="fa-solid fa-layer-group"></i></div><div><b>MetaHosting</b></div></div>
+  </div>
+
+  <div class="auth">
+    <div class="card">
+      <div class="h2" id="auth-title">Masuk ke MetaHosting</div>
+      <div class="underline"></div>
+      <p class="lead" id="auth-sub" style="margin-top:12px">Kelola web &amp; shortlink Anda dari satu dashboard.</p>
+
+      <div class="seg" style="margin:22px 0 24px">
+        <button type="button" class="on" id="t-login" onclick="authTab('login')"><i class="fa-solid fa-right-to-bracket"></i> Masuk</button>
+        <button type="button" class="" id="t-register" onclick="authTab('register')"><i class="fa-solid fa-user-plus"></i> Daftar</button>
+      </div>
+
+            
+      <!-- FORM MASUK -->
+      <form method="POST" action="login.php" id="f-login" style="display:block">
+        <input type="hidden" name="csrf" value="1c3754153ef60b03f82f5e8a2647321373cc7288e781b9140d22e3205df4faba">        <input type="hidden" name="action" value="login">
+        <div class="field"><span class="label">Email</span>
+          <div class="input has-icon"><i class="fa-regular fa-envelope ic"></i><input type="email" name="email" value="" placeholder="email@contoh.com" autocomplete="email" required></div></div>
+        <div class="field"><span class="label">Password</span>
+          <div class="input has-icon"><i class="fa-solid fa-lock ic"></i><input type="password" id="pass-login" name="password" placeholder="Minimal 8 karakter" autocomplete="current-password" required><i class="fa-solid fa-eye eye" onclick="togglePass('pass-login', this)"></i></div></div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:6px">Masuk Sekarang <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+
+      <!-- FORM DAFTAR (tanpa kode undangan) -->
+      <form method="POST" action="login.php" id="f-register" style="display:none">
+        <input type="hidden" name="csrf" value="1c3754153ef60b03f82f5e8a2647321373cc7288e781b9140d22e3205df4faba">        <input type="hidden" name="action" value="register">
+        <div class="field"><span class="label">Nama Lengkap</span><div class="input"><input type="text" name="name" maxlength="100" value="" placeholder="Nama Anda" autocomplete="name" required></div></div>
+        <div class="field"><span class="label">Email</span><div class="input"><input type="email" name="email" maxlength="150" value="" placeholder="email@contoh.com" autocomplete="email" required></div></div>
+        <div class="field"><span class="label">Password</span><div class="input"><input type="password" id="pass-reg" name="password" minlength="8" placeholder="Minimal 8 karakter" autocomplete="new-password" required><i class="fa-solid fa-eye eye" onclick="togglePass('pass-reg', this)"></i></div></div>
+        <button type="submit" class="btn btn-primary btn-block">Buat Akun</button>
+      </form>
+
+      <a href="https://whatsapp.com/channel/0029VbC5YkmCcW4wuZkIsg1c" target="_blank" rel="noopener" class="banner wa" style="margin-top:22px"><div class="bi"><i class="fa-brands fa-whatsapp"></i></div><div><b>Join Saluran WhatsApp</b><span>Info &amp; update terbaru ada di sini</span></div><i class="fa-solid fa-chevron-right go"></i></a>      <p style="text-align:center;font-size:13px;color:var(--sub);margin-top:20px">Satu akun untuk semua web &amp; shortlink Anda.</p>
+    </div>
+  </div>
+
+  <script>
+    function authTab(t){
+      const l = t === 'login';
+      document.getElementById('f-login').style.display = l ? 'block' : 'none';
+      document.getElementById('f-register').style.display = l ? 'none' : 'block';
+      document.getElementById('t-login').classList.toggle('on', l);
+      document.getElementById('t-register').classList.toggle('on', !l);
+      document.getElementById('auth-title').textContent = l ? 'Masuk ke MetaHosting' : 'Buat akun MetaHosting';
+      document.getElementById('auth-sub').textContent = l ? 'Kelola web & shortlink Anda dari satu dashboard.' : 'Buat akun gratis, langsung bisa dipakai.';
+    }
+    function togglePass(id, icon){
+      const i = document.getElementById(id);
+      const show = i.type === 'password';
+      i.type = show ? 'text' : 'password';
+      icon.classList.toggle('fa-eye', !show);
+      icon.classList.toggle('fa-eye-slash', show);
+    }
+  </script>
+</body>
+</html>
